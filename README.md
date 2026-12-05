@@ -583,12 +583,12 @@ body {
 
             <div class="farm-photo">
                 <img src="image%2010.jpg" alt="Our memory 10">
-                <p>Another favorite memory ♡</p>
+                <p>Sarap HAHAHAHHAH</p>
             </div>
 
             <div class="farm-photo">
                 <img src="image%2011.jpg" alt="Our memory 11">
-                <p>One more memory with you</p>
+                <p>Kulitan ng mga baliw</p>
             </div>
 
         </div>
