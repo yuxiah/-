@@ -607,6 +607,29 @@ body {
     </button>
 
 <!-- MESSAGE POPUP -->
+
+<div class="farm-ending">
+    <h2>Our little world ♡</h2>
+
+    <p>
+        Here's to all the little moments we've shared,
+        the memories we've made, and all the ones we
+        haven't experienced yet.
+    </p>
+
+    <p>
+        Thank you for being my favorite person and my
+        favorite co-op partner. :DDD
+    </p>
+</div>
+
+<button class="farm-button" onclick="closeFarm()">
+    Back to our billiards ♡
+</button>
+
+</section>
+
+<!-- MESSAGE POPUP -->
 <div class="modal" id="messageModal" onclick="closeOutside(event)">
     <div class="modal-content">
         <h3 id="modalTitle">Only little messages</h3>
