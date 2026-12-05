@@ -581,6 +581,16 @@ body {
                 <p>Mwehehe ♡</p>
             </div>
 
+            <div class="farm-photo">
+                <img src="image%2010.jpg" alt="Our memory 10">
+                <p>Another favorite memory ♡</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%2011.jpg" alt="Our memory 11">
+                <p>One more memory with you</p>
+            </div>
+
         </div>
 
         <div class="farm-ending">
