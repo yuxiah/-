@@ -544,53 +544,48 @@ body {
     <div class="farm-gallery">
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/x855y771/945685035-1460731568975919-2641223702887165346-n.jpg"  alt="Our memory 1">
-            <p>One of my favorite moments with you ♡</p>
+            <img src="images/image1.jpg"  alt="Our memory 1">
+            <p>Flowers?</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/20d11xSs/943390923-1505711198158104-9095971200434397921-n.jpg" alt="Our memory 2">
-            <p>Us being us HAHAHAHA</p>
+            <img src="images/image2.jpg" alt="Our memory 2">
+            <p>Mwaaaa</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/TBDv6QrN/943458403-1149798464576413-4099240179409444222-n.jpg" alt="Our memory 3">
-            <p>Another little piece of us :))</p>
+            <img src="images/image3.jpg" alt="Our memory 3">
+            <p>Fish</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/Pv5GH7Sd/944826974-4875353866028133-1588714511651775841-n.jpg" alt="Our memory 4">
-            <p>Keeping this one forever ♡</p>
+            <img src="images/image4.jpg" alt="Our memory 4">
+            <p>:))</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/wZx80w0x/943984675-2295966500977084-3487932433834809643-n.jpg" alt="Our memory 5">
-            <p>Just happy moments with you</p>
+            <img src="images/image5.jpg" alt="Our memory 5">
+            <p>Distracted you</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/qMh5H9NQ/943930615-1476040043856585-7674664364451547336-n.jpg" alt="Our memory 6">
-            <p>My favorite person to make memories with</p>
+            <img src="images/image6.jpg" alt="Our memory 6">
+            <p>Pogggiiii</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/ksn2VTD8/945522899-1703792234664440-625817256776717397-n.jpg" alt="Our memory 7">
-            <p>More moments I'd love to keep</p>
+            <img src="images/image7.jpg" alt="Our memory 7">
+            <p>Cutie, baby</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/RTzRTsst/944583746-1033872592320529-1323812643203391192-n.jpg" alt="Our memory 8">
-            <p>It's always better when it's with you</p>
+            <img src="images/image8.jpg" 1alt="Our memory 8">
+            <p>:DD</p>
         </div>
 
         <div class="farm-photo">
-            <img src="https://i.ibb.co/8Dp9f4c3/943548306-1178617318248932-7129455912760050251-n.jpg" alt="Our memory 9">
-            <p>A little memory to look back on ♡</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="https://i.ibb.co/wr66TzzS/945685035-1460731568975919-2641223702887165346-n.jpg" alt="Our memory 10">
-            <p>And one more, because why not hehe</p>
+            <img src="images/image9.jpg" alt="Our memory 9">
+            <p>Mwehehe ♡</p>
         </div>
 
     </div>
