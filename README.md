@@ -30,7 +30,6 @@ body {
     text-align: center;
     background: radial-gradient(ellipse at center, #164b36 0%, #08281e 65%, #041710 100%);
     position: relative;
-    overflow: hidden;
 }
 
 #page-header h1 {
@@ -131,8 +130,6 @@ body {
     color: #092218;
 }
 
-/* ANIMATION */
-
 .table.playing .cue {
     animation: cueStrike .65s ease-in forwards;
 }
@@ -153,7 +150,7 @@ body {
     100% { transform: translate(0,150px); opacity: 0; }
 }
 
-/* MESSAGE SECTION */
+/* BIRTHDAY SECTION */
 
 #birthday-section {
     display: none;
@@ -280,14 +277,32 @@ body {
     box-shadow: 0 0 15px #d7bd8055, inset -4px -5px 8px #0007;
 }
 
-/* POPUP */
+/* BUTTONS */
+
+.farm-button {
+    background: #8b633d;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin: 12px 5px;
+    transition: .3s;
+}
+
+.farm-button:hover {
+    background: #68472c;
+}
+
+/* MESSAGE POPUP */
 
 .modal {
     display: none;
     position: fixed;
     inset: 0;
     background: #000b;
-    z-index: 10;
+    z-index: 1000;
     justify-content: center;
     align-items: center;
     padding: 22px;
@@ -332,7 +347,7 @@ body {
     cursor: pointer;
 }
 
-/* RONLIN FARM / MEMORIES SECTION */
+/* RONLIN FARM / MEMORIES */
 
 #farm-section {
     display: none;
@@ -408,7 +423,7 @@ body {
     padding: 0 5px;
 }
 
-#farm-section .farm-ending h2 {
+.farm-ending h2 {
     color: #80552f;
     font-size: 24px;
     font-weight: normal;
@@ -419,40 +434,15 @@ body {
     margin-bottom: 12px;
 }
 
-.farm-button {
-    background: #8b633d;
-    color: white;
-    border: none;
-    padding: 12px 22px;
-    border-radius: 25px;
-    font-size: 0.95rem;
-    cursor: pointer;
-    margin: 12px 5px;
-    transition: .3s;
-}
-
-.farm-button:hover {
-    background: #68472c;
-}
-
 @media (max-width: 360px) {
     .table { height: 350px; }
     .ball { width: 43px; height: 43px; }
     .ball span { width: 19px; height: 19px; font-size: 11px; }
     .rack { gap: 5px; }
     .rack-row { gap: 5px; }
-
-    .farm-gallery {
-        gap: 10px;
-    }
-
-    .farm-photo img {
-        height: 145px;
-    }
-
-    .farm-photo p {
-        font-size: 0.72rem;
-    }
+    .farm-gallery { gap: 10px; }
+    .farm-photo img { height: 145px; }
+    .farm-photo p { font-size: 0.72rem; }
 }
 </style>
 </head>
@@ -461,13 +451,13 @@ body {
 
 <div class="container">
 
-    <!-- OPENING HEADER -->
     <div id="page-header">
         <h1>Happy Birthday, Baby!</h1>
         <p class="subtitle">Siyang tunay na adik sa bilyar :P</p>
     </div>
 
-    <!-- FIRST SCREEN -->
+    <!-- OPENING SCREEN -->
+
     <div class="table" id="poolTable">
         <div class="pocket p1"></div>
         <div class="pocket p2"></div>
@@ -476,18 +466,21 @@ body {
         <div class="pocket p5"></div>
         <div class="pocket p6"></div>
 
-        <div class="opening-content" id="openingContent">
+        <div class="opening-content">
             <div class="cue"></div>
             <div class="white-ball"></div>
+
             <button class="enter-btn" id="enterBtn" onclick="startGame()">
                 Clliiiiickkkkkkkk
             </button>
         </div>
     </div>
 
-    <!-- SECOND SCREEN: BALL RACK -->
+    <!-- BIRTHDAY MESSAGES -->
+
     <section id="birthday-section">
         <h2>For my pogi na boyfie :v</h2>
+
         <p class="instruction">
             Decided to make every ball have a message
         </p>
@@ -531,105 +524,100 @@ body {
         </button>
     </section>
 
-    
-   
-<!-- RONLIN FARM / OUR MEMORIES -->
-<section id="farm-section">
+    <!-- RONLIN FARM / OUR MEMORIES -->
 
-    <h1>RonLin Farm</h1>
-    <p class="farm-subtitle">
-        A little collection of my favorite memories with you :VV
-    </p>
+    <section id="farm-section">
 
-    <div class="farm-gallery">
+        <h1>RonLin Farm</h1>
 
-        <div class="farm-photo">
-            <img src="images/image1.jpg"  alt="Our memory 1">
-            <p>Flowers?</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image2.jpg" alt="Our memory 2">
-            <p>Mwaaaa</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image3.jpg" alt="Our memory 3">
-            <p>Fish</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image4.jpg" alt="Our memory 4">
-            <p>:))</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image5.jpg" alt="Our memory 5">
-            <p>Distracted you</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image6.jpg" alt="Our memory 6">
-            <p>Pogggiiii</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image7.jpg" alt="Our memory 7">
-            <p>Cutie, baby</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image8.jpg" 1alt="Our memory 8">
-            <p>:DD</p>
-        </div>
-
-        <div class="farm-photo">
-            <img src="images/image9.jpg" alt="Our memory 9">
-            <p>Mwehehe ♡</p>
-        </div>
-
-    </div>
-
-    <div class="farm-ending">
-        <h2>Our little world ♡</h2>
-        <p>
-            Here's to all the little moments we've shared,
-            the memories we've made, and all the ones we
-            haven't experienced yet.
-        <p>
-        Thank you for
-            being my favorite person and my favorite co-op
-            partner. :DDD
+        <p class="farm-subtitle">
+            A little collection of my favorite memories with you :VV
         </p>
 
-    <button class="farm-button" onclick="closeFarm()">
-        Back to our billiards ♡
-    </button>
+        <div class="farm-gallery">
 
-<!-- MESSAGE POPUP -->
+            <div class="farm-photo">
+                <img src="image%201.jpg" alt="Our memory 1">
+                <p>Flowers?</p>
+            </div>
 
-<div class="farm-ending">
-    <h2>Our little world ♡</h2>
+            <div class="farm-photo">
+                <img src="image%202.jpg" alt="Our memory 2">
+                <p>Mwaaaa</p>
+            </div>
 
-    <p>
-        Here's to all the little moments we've shared,
-        the memories we've made, and all the ones we
-        haven't experienced yet.
-    </p>
+            <div class="farm-photo">
+                <img src="image%203.jpg" alt="Our memory 3">
+                <p>Fish</p>
+            </div>
 
-    <p>
-        Thank you for being my favorite person and my
-        favorite co-op partner. :DDD
-    </p>
+            <div class="farm-photo">
+                <img src="image%204.jpg" alt="Our memory 4">
+                <p>:))</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%205.jpg" alt="Our memory 5">
+                <p>Distracted you</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%206.jpg" alt="Our memory 6">
+                <p>Pogggiiii</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%207.jpg" alt="Our memory 7">
+                <p>Cutie, baby</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%208.jpg" alt="Our memory 8">
+                <p>:DD</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%209.jpg" alt="Our memory 9">
+                <p>Mwehehe ♡</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%2010.jpg" alt="Our memory 10">
+                <p>Another favorite memory ♡</p>
+            </div>
+
+            <div class="farm-photo">
+                <img src="image%2011.jpg" alt="Our memory 11">
+                <p>One more memory with you</p>
+            </div>
+
+        </div>
+
+        <div class="farm-ending">
+            <h2>Our little world ♡</h2>
+
+            <p>
+                Here's to all the little moments we've shared,
+                the memories we've made, and all the ones we
+                haven't experienced yet.
+            </p>
+
+            <p>
+                Thank you for being my favorite person and my
+                favorite co-op partner. :DDD
+            </p>
+        </div>
+
+        <button class="farm-button" onclick="closeFarm()">
+            Back to our billiards ♡
+        </button>
+
+    </section>
+
 </div>
 
-<button class="farm-button" onclick="closeFarm()">
-    Back to our billiards ♡
-</button>
+<!-- MESSAGE POPUP, OUTSIDE THE MAIN CONTAINER -->
 
-</section>
-
-<!-- MESSAGE POPUP -->
 <div class="modal" id="messageModal" onclick="closeOutside(event)">
     <div class="modal-content">
         <h3 id="modalTitle">Only little messages</h3>
@@ -640,7 +628,7 @@ body {
 
 <script>
 
-// YOUR BIRTHDAY MESSAGES
+/* YOUR 15 BIRTHDAY MESSAGES */
 
 const messages = {
     1: {
@@ -655,7 +643,7 @@ const messages = {
 
     3: {
         title: "'Always' in everything",
-        text: "To my 'Always' — the person I aaway, inaaway, ginagalit, pinapagalitan, and takbuhan whenever I feel too tired with everything. I hope you know that you can always come to me too, okay? You don't have to figure everything out on your own and please, never let anyone take that kulit away from you."
+        text: "To my 'Always', the person I aaway, inaaway, ginagalit, pinapagalitan, and takbuhan whenever I feel too tired with everything. I hope you know that you can always come to me too, okay? You don't have to figure everything out on your own and please, never let anyone take that kulit away from you."
     },
 
     4: {
@@ -719,7 +707,7 @@ const messages = {
     }
 };
 
-// MOVE TO THE SECOND SCREEN
+/* OPEN THE BIRTHDAY PAGE */
 
 function startGame() {
     const table = document.getElementById("poolTable");
@@ -743,27 +731,29 @@ function startGame() {
     }, 1100);
 }
 
-// SHOW THE SELECTED BALL MESSAGE
+/* SHOW THE SELECTED BALL MESSAGE */
 
 function showMessage(number) {
     const message = messages[number];
-    if (!message) return;
+
+    if (!message) {
+        console.error("Message not found:", number);
+        return;
+    }
 
     document.getElementById("modalTitle").textContent = message.title;
     document.getElementById("modalMessage").textContent = message.text;
 
-    document.getElementById("birthday-section").style.display = "none";
     document.getElementById("messageModal").style.display = "flex";
 }
 
-// CLOSE MESSAGE AND RETURN TO BALL RACK
+/* CLOSE THE MESSAGE POPUP */
 
 function closeModal() {
     document.getElementById("messageModal").style.display = "none";
-    document.getElementById("birthday-section").style.display = "block";
 }
 
-// CLOSE WHEN TAPPING OUTSIDE THE MESSAGE
+/* CLOSE WHEN CLICKING OUTSIDE THE POPUP */
 
 function closeOutside(event) {
     if (event.target.id === "messageModal") {
@@ -771,7 +761,7 @@ function closeOutside(event) {
     }
 }
 
-// OPEN RONLIN FARM / MEMORIES
+/* OPEN RONLIN FARM */
 
 function openFarm() {
     document.getElementById("birthday-section").style.display = "none";
@@ -783,7 +773,7 @@ function openFarm() {
     });
 }
 
-// RETURN TO BALL RACK
+/* RETURN TO THE BILLIARD BALLS */
 
 function closeFarm() {
     document.getElementById("farm-section").style.display = "none";
@@ -797,3 +787,5 @@ function closeFarm() {
 
 </script>
 
+</body>
+</html>
