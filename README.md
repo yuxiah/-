@@ -1,6 +1,4 @@
-# happybdaybusseng
 
-<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -608,13 +606,10 @@ body {
             being my favorite person and my favorite co-op
             partner. :DDD
         </p>
-    </div>
 
     <button class="farm-button" onclick="closeFarm()">
         Back to our billiards ♡
     </button>
-
-</section>
 
 <!-- MESSAGE POPUP -->
 <div class="modal" id="messageModal" onclick="closeOutside(event)">
@@ -784,5 +779,3 @@ function closeFarm() {
 
 </script>
 
-</body>
-</html>
